@@ -66,17 +66,11 @@ While editing a project in *Godot*:
 Conflicts that are safe to ignore:
     -  `addons/plugin_updater/`
     -  `addons/clean_copy_examples/`
-    -  `addons/maaacks_scene_loader/`
-    -  `addons/maaacks_music_controller/`
-    -  `addons/maaacks_ui_sound_controller/`
 6.  Click to **Install**.
 7.  Reload the project (you may see errors before you do this).
 8.  Enable the plugin(s) from the **Project > Project Settings > Plugins** tab.  
     1.  Optionally, enable the following:
         -  *Plugin Updater*
-        -  *Maaack's Scene Loader*
-        -  *Maaack's Music Controller*
-        -  *Maaack's UI Sound Controller*
     2.  Enable *Maaack's Menus Template*.
     3.  If it's enabled for the first time, the setup wizard will start.  
         Close the window behind it and complete the setup wizard.  
