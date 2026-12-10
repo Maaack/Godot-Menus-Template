@@ -346,10 +346,6 @@ game_scene_path=""
 
 disable_install_audio_busses=true
 
-[maaacks_scene_loader]
-
-loading_scene_path="res://scenes/loading_screens/loading_screen.tscn"
-
 [maaacks_ui_sound_controller]
 
 disable_install_audio_busses=true
