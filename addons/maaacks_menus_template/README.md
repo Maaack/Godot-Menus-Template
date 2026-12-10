@@ -5,7 +5,7 @@
 ![GitHub Release Date](https://img.shields.io/github/release-date/Maaack/Godot-Menus-Template)
 [![Discord members](https://img.shields.io/discord/772191827570720798.svg?label=&logo=discord&logoColor=ffffff)](https://discord.gg/AyZrJh5AMp)  
 
-This template has a main menu, options menus, pause menu, credits, and scene loader.  
+This template has a main menu, options menus, pause menu, and credits.  
 
 For *Godot 4.8* (4.4+ compatible)
 
