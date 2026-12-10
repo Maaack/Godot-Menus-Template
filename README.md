@@ -5,19 +5,19 @@
 ![GitHub Release Date](https://img.shields.io/github/release-date/Maaack/Godot-Menus-Template)
 [![Discord members](https://img.shields.io/discord/772191827570720798.svg?label=&logo=discord&logoColor=ffffff)](https://discord.gg/AyZrJh5AMp)  
 
-This template has a main menu, options menus, pause menu, credits, and scene loader.  
+This template has a main menu, options menus, pause menu, and credits.  
 
-For *Godot 4.7* (4.4+ compatible)
+For *Godot 4.8* (4.4+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template) of *[Maaack's Game Template](https://github.com/Maaack/Godot-Game-Template)*, which includes additional features.
+
+This template was originally made for Godot Wild Jam. To avoid ethical concerns and to be compatible with that jam, this repo has a no AI/LLM-generated output policy. Please open an [issue](https://github.com/Maaack/Godot-Menus-Template/issues) if there is a violation.  
 
 ## Objective
 
 Setup menus and accessibility features in about 15 minutes.
 
 The template can be the start of a new project, or plug into an existing one. It is game agnostic (2D or 3D) and can work with multiple target resolutions, up to 4k and down to 640x360. It's meant to cover the needs for a typical game jam, while remaining scalable and extensible enough to support commercial games.
-
-This template was originally made for Godot Wild Jam, and shares a no AI/LLM-gen policy. Please open an [issue](https://github.com/Maaack/Godot-Menus-Template/issues) if there is a violation.  
 
 ## Choosing A Template
 
@@ -66,17 +66,11 @@ While editing a project in *Godot*:
 Conflicts that are safe to ignore:
     -  `addons/plugin_updater/`
     -  `addons/clean_copy_examples/`
-    -  `addons/maaacks_scene_loader/`
-    -  `addons/maaacks_music_controller/`
-    -  `addons/maaacks_ui_sound_controller/`
 6.  Click to **Install**.
 7.  Reload the project (you may see errors before you do this).
 8.  Enable the plugin(s) from the **Project > Project Settings > Plugins** tab.  
     1.  Optionally, enable the following:
         -  *Plugin Updater*
-        -  *Maaack's Scene Loader*
-        -  *Maaack's Music Controller*
-        -  *Maaack's UI Sound Controller*
     2.  Enable *Maaack's Menus Template*.
     3.  If it's enabled for the first time, the setup wizard will start.  
         Close the window behind it and complete the setup wizard.  
